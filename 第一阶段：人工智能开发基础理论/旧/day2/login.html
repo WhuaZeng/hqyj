@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <!--
+        form表单
+            action => 找服务器 , 用 百度的服务器模拟 http://www.baidu.com
+            input => 输入框
+                placeholder => 提示框
+                type =>
+                    text => 普通文本输入
+                    password => 密码框
+                    button => 普通按钮
+                    submit => 提交按钮
+                value => 默认值
+                name => 传给服务器的字段
+            https://www.baidu.com/?
+                username=admin&password=1234567
+    -->
+    <form action="http://www.baidu.com">
+        账号: <input placeholder="请输入账号" type="text" name="username"><br>
+        密码: <input placeholder="请输入账号" type="password" name="password"><br>
+        <input type="submit" value="登录"><br>
+    </form>
+</body>
+</html>
